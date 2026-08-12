@@ -51,7 +51,7 @@ dependencies:
   fl_chart: ^1.2.0
 
   # UI - Timeline ================================
-  timelines_plus: ^2.0.0
+  timelines_plus: ^2.0.1
 
   # UI - Loading ================================
   skeletonizer: ^2.1.3
